@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dehan001.github.io/sitemap.xml
