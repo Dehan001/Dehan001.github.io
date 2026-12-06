@@ -57,7 +57,7 @@ function shell({path='',title=me.name+' | Research portfolio',desc='Farhan Noor 
 }
 async function page(opts){await write((opts.path||'')+'index.html',shell(opts));}
 function hero(){return `<section class="hero"><div class="wrap hero-grid"><div class="hero-copy">
-<p class="eyebrow hero-kicker"><span class="kicker-rule"></span> Computer science / Research portfolio</p>
+
 <h1>Farhan Noor<br><em>Dehan</em><span class="name-period" aria-hidden="true">.</span></h1><p class="bangla" lang="bn">${e(me.bangla)}</p>
 <p class="hero-lede">I study what a model can—and can’t—read from <strong>a protein density map</strong> or <strong>a sentence in context.</strong></p>
 <div class="identity"><img src="media/farhan-dehan.jpg" alt="" width="52" height="52"><div><strong>${e(me.role)} · ${e(me.university)}</strong><span>${e(me.lab)} · ${e(me.place)}</span></div></div>
